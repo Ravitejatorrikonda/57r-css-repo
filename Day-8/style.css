@@ -1,0 +1,46 @@
+/* body{
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 200px;
+    height: 200px;
+    background-color: lightcoral;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+p{
+    font-size: 2rem;
+    color: white;
+    opacity: 0;
+    transition: all 3s ease;
+}
+p:hover{
+    opacity: 1;
+} */
+ .container{
+    width: 500px;
+    height: 500px;
+    border: 2px solid;
+ }
+ img{
+    display: none;
+    width: 100%;
+
+ }
+ .btn1:hover~.img1{
+    display: block;
+ }
+ .btn2:hover~.img2{
+    display: block;
+ }
+ .btn3:hover~.img3{
+    display: block;
+ }
+
+
+
